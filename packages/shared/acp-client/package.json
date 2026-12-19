@@ -1,0 +1,25 @@
+{
+  "name": "@pi-workspace/acp-client",
+  "version": "0.1.0",
+  "description": "Reusable TypeScript client for Google Antigravity ACP (Agent Client Protocol) over stdio",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm build && node --test dist/__tests__/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^2.12.1",
+    "zod": "^4.0.0"
+  }
+}

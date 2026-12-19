@@ -1,0 +1,25 @@
+{
+  "name": "@pi-workspace/pi-antigravity-acp",
+  "version": "0.3.0",
+  "description": "Pi (pi.dev) extension bridging Pi and Google Antigravity via Gemini's Agent Client Protocol (agy acp)",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "antigravity", "gemini", "acp"],
+  "pi": {
+    "extensions": ["./src/index.ts"],
+    "changelogPath": "./CHANGELOG.md"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test src/__tests__/*.test.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@pi-workspace/acp-client": "workspace:*"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}

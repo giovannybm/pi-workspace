@@ -1,0 +1,19 @@
+{
+  "name": "@pi-workspace/pi-theme-gio-dev",
+  "version": "0.1.0",
+  "description": "Pi (pi.dev) theme + pixel-art startup header: gio.dev (pi info) (pi logo)",
+  "type": "module",
+  "keywords": ["pi-package", "pi-theme", "theme", "header", "gio-dev"],
+  "pi": {
+    "themes": ["./themes/*.json"],
+    "extensions": ["./src/index.ts"]
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test src/__tests__/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}

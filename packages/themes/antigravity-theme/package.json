@@ -1,0 +1,9 @@
+{
+  "name": "@pi-workspace/pi-theme-antigravity",
+  "version": "0.1.0",
+  "description": "Antigravity Neon dark theme for Pi (pi.dev)",
+  "keywords": ["pi-package", "pi-theme", "antigravity", "theme"],
+  "pi": {
+    "themes": ["./themes/*.json"]
+  }
+}

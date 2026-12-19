@@ -1,0 +1,8 @@
+packages:
+  - "packages/shared/*"
+  - "packages/extensions/*"
+  - "packages/themes/*"
+  - "packages/skills/*"
+
+allowBuilds:
+  protobufjs: false

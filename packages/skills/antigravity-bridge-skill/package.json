@@ -1,0 +1,9 @@
+{
+  "name": "@pi-workspace/pi-skill-antigravity",
+  "version": "0.1.0",
+  "description": "Pi (pi.dev) skill for delegating complex tasks to Google Antigravity via ACP",
+  "keywords": ["pi-package", "pi-skill", "antigravity", "acp"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
